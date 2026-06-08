@@ -1,0 +1,1274 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Python Complete Notes — Sheryians Coding School</title>
+  <meta name="description" content="Complete Python programming notes from basics to advanced OOP. Learn Python with Sheryians Coding School.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Mobile Menu Button -->
+<button class="mobile-menu-btn" id="menuBtn" aria-label="Toggle navigation">☰</button>
+
+<!-- ══ SIDEBAR ══ -->
+<nav class="sidebar" id="sidebar">
+  <div class="sidebar-logo">
+    <h2>Sheryians Coding School</h2>
+    <p>Python Complete Notes</p>
+  </div>
+  <div class="sidebar-nav">
+    <div class="nav-label">Start Here</div>
+    <a href="#cover">📘 Cover</a>
+    <div class="nav-label">Introduction</div>
+    <a href="#intro">🐍 What is Python?</a>
+    <div class="nav-label">Chapters</div>
+    <a href="#ch01">01 — Installation</a>
+    <a href="#ch02">02 — Comments &amp; Variables</a>
+    <a href="#ch03">03 — Data Types</a>
+    <a href="#ch04">04 — Strings &amp; Type Conversion</a>
+    <a href="#ch05">05 — Input, Output &amp; Operators</a>
+    <a href="#ch06">06 — Conditional Statements</a>
+    <a href="#ch07">07 — Loops</a>
+    <a href="#ch08">08 — For Loop</a>
+    <a href="#ch09">09 — While Loop</a>
+    <a href="#ch10">10 — Functions</a>
+    <a href="#ch11">11 — Data Structures</a>
+    <a href="#ch12">12 — List</a>
+    <a href="#ch13">13 — Tuple</a>
+    <a href="#ch14">14 — Set</a>
+    <a href="#ch15">15 — Dictionary</a>
+    <a href="#ch16">16 — Exception Handling</a>
+    <a href="#ch17">17 — File Handling</a>
+    <a href="#ch18">18 — OOP in Python</a>
+    <a href="#ch19">19 — Classes</a>
+    <a href="#ch20">20 — Objects</a>
+    <a href="#ch21">21 — Constructor</a>
+    <a href="#ch22">22 — Attributes &amp; Methods</a>
+    <a href="#ch23">23 — Inheritance</a>
+    <a href="#ch24">24 — Polymorphism</a>
+    <a href="#ch25">25 — Encapsulation</a>
+    <a href="#ch26">26 — Abstraction</a>
+    <a href="#ch27">27 — Dunder Methods</a>
+    <a href="#ch28">28 — Advanced Topics</a>
+  </div>
+</nav>
+
+<div class="main">
+
+<!-- ══ COVER ══ -->
+<section id="cover" class="cover">
+  <div class="cover-badge">Sheryians Coding School</div>
+  <h1>Python<br><span>Complete Notes</span></h1>
+  <p class="cover-sub">From your very first line of code to advanced OOP — everything you need, in one place.</p>
+  <div class="cover-note">
+    🎬 <strong>Watch alongside!</strong> This book is designed to work hand-in-hand with the video series on <strong>Sheryians AI</strong> on YouTube. Every concept here has a matching video explanation.
+  </div>
+  <div class="cover-footer">made with ❤️ &nbsp;·&nbsp; Sheryians Coding School</div>
+</section>
+
+
+<!-- ══ INTRO ══ -->
+<section id="intro">
+  <div class="chapter-header" data-num="00">
+    <div class="chapter-num">Introduction</div>
+    <h1>What is Python?</h1>
+  </div>
+  <div class="content">
+
+    <div class="section">
+      <h2>🐍 Python in Simple Words</h2>
+      <p>Python is a <strong>high-level, general-purpose programming language</strong> created by <strong>Guido van Rossum</strong> and first released in <strong>1991</strong>. The name comes not from the snake, but from the British comedy show <em>Monty Python's Flying Circus</em> — because Guido wanted the language to be fun to use.</p>
+      <p>Python is designed to be <strong>simple to read and write</strong>. Its syntax looks almost like plain English, which is why it's the most beginner-friendly language in the world — and at the same time, powerful enough to run Instagram, YouTube, and NASA systems.</p>
+      <div class="compare-grid">
+        <div class="compare-card">
+          <h4>👶 Easy to Learn</h4>
+          <p>No semicolons, no curly braces, no type declarations. Just clean, readable code that looks like English.</p>
+        </div>
+        <div class="compare-card">
+          <h4>💪 Incredibly Powerful</h4>
+          <p>Used in AI, web development, data science, automation, game dev, cybersecurity and more.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="section">
+      <h2>⚙️ How Does Code Actually Run?</h2>
+      <p>Before Python makes sense, you need to understand how computers run code. There are two main approaches — <strong>Compiled</strong> and <strong>Interpreted</strong>.</p>
+
+      <div class="compare-card" style="background:linear-gradient(135deg,#EEF2FF,#F5F3FF);border:1px solid var(--indigo-border);border-radius:16px;padding:26px 30px;margin:16px 0;">
+        <h4>🏗️ Compiled Languages — Build First, Run Later</h4>
+        <p>Think of it like <strong>translating an entire book</strong> from Hindi to English before giving it to someone. The whole translation happens upfront — this is called <em>compiling</em>. Once compiled, the program runs extremely fast because the computer already has the translation ready.</p>
+        <div class="flow-diagram">
+          <div class="flow-step">📝 Source Code</div>
+          <span class="flow-arrow">→</span>
+          <div class="flow-step">🔨 Compiler</div>
+          <span class="flow-arrow">→</span>
+          <div class="flow-step">⚡ Machine Code</div>
+          <span class="flow-arrow">→</span>
+          <div class="flow-step flow-step-highlight">🖥️ Runs!</div>
+        </div>
+        <p class="flow-examples">Examples: C, C++, Rust, Go</p>
+      </div>
+
+      <div class="compare-card" style="background:linear-gradient(135deg,#ECFDF5,#F0FDF4);border:1px solid #A7F3D0;border-radius:16px;padding:26px 30px;margin:16px 0;">
+        <h4 style="color:#059669;">🎭 Interpreted Languages — Translate Line by Line</h4>
+        <p>Think of it like a <strong>live interpreter at a conference</strong> who translates speech sentence by sentence as the speaker talks. There's no pre-translation — each line is read, translated, and executed one at a time.</p>
+        <div class="flow-diagram">
+          <div class="flow-step flow-step-green">📝 Source Code</div>
+          <span class="flow-arrow flow-arrow-green">→</span>
+          <div class="flow-step flow-step-green">🔄 Interpreter<br><small>(line by line)</small></div>
+          <span class="flow-arrow flow-arrow-green">→</span>
+          <div class="flow-step flow-step-green-highlight">🖥️ Runs!</div>
+        </div>
+        <p class="flow-examples">Examples: <strong>Python</strong>, JavaScript, Ruby</p>
+      </div>
+
+      <div class="callout callout-info">
+        <span class="callout-icon">🐍</span>
+        <div class="callout-text"><strong>Where does Python fit?</strong> Python is an <strong>interpreted language</strong>. When you run a Python file, the Python interpreter reads your code line by line and executes it immediately. That's why errors show up one at a time — it stops at the first problem it hits.</div>
+      </div>
+    </div>
+
+    <div class="section">
+      <h2>⚖️ Compiled vs Interpreted — Side by Side</h2>
+      <table class="styled-table">
+        <tr><th>Feature</th><th>Compiled</th><th>Interpreted (Python)</th></tr>
+        <tr><td>Translation</td><td>All at once before running</td><td>Line by line while running</td></tr>
+        <tr><td>Speed</td><td>⚡ Faster execution</td><td>🐢 Slightly slower</td></tr>
+        <tr><td>Error Detection</td><td>All errors found before running</td><td>Stops at the first error</td></tr>
+        <tr><td>Portability</td><td>Platform-specific binary</td><td>Runs anywhere Python is installed</td></tr>
+        <tr><td>Development Speed</td><td>Slower to write &amp; test</td><td>✅ Fast to write &amp; test</td></tr>
+        <tr><td>Examples</td><td>C, C++, Rust, Go</td><td>Python, JavaScript, Ruby</td></tr>
+      </table>
+      <div class="callout callout-warn">
+        <span class="callout-icon">💡</span>
+        <div class="callout-text"><strong>Fun fact:</strong> Python actually compiles your code to <em>bytecode</em> (<code>.pyc</code> files) first, then interprets that bytecode using the Python Virtual Machine (PVM). So technically it's a bit of both — but we call it interpreted because you never see or manage the compiled step.</div>
+      </div>
+    </div>
+
+    <div class="section">
+      <h2>🌍 Why Python? Where is it Used?</h2>
+      <p>Python's simplicity and the massive ecosystem of libraries make it useful in almost every field of technology. Here's where Python truly shines:</p>
+
+      <div class="feature-grid">
+        <div class="feature-card">
+          <div class="card-icon">🤖</div>
+          <h4>AI &amp; Machine Learning</h4>
+          <p>Libraries like TensorFlow, PyTorch, and scikit-learn make Python the #1 language for AI. ChatGPT, Gemini, and most modern AI tools are built with Python.</p>
+        </div>
+        <div class="feature-card">
+          <div class="card-icon">📊</div>
+          <h4>Data Science &amp; Analytics</h4>
+          <p>Pandas, NumPy, Matplotlib — companies use Python to analyse millions of rows of data and turn them into insights and charts.</p>
+        </div>
+        <div class="feature-card">
+          <div class="card-icon">🌐</div>
+          <h4>Web Development</h4>
+          <p>Django and Flask are powerful Python frameworks. Instagram, Pinterest, and Spotify's backend all run on Python.</p>
+        </div>
+        <div class="feature-card">
+          <div class="card-icon">⚙️</div>
+          <h4>Automation &amp; Scripting</h4>
+          <p>Automate boring tasks — rename 1000 files, scrape websites, send automated emails, schedule tasks. Python makes it simple.</p>
+        </div>
+        <div class="feature-card">
+          <div class="card-icon">🔐</div>
+          <h4>Cybersecurity</h4>
+          <p>Python is the go-to language for ethical hacking and penetration testing. Tools like Metasploit and many security scripts are Python-based.</p>
+        </div>
+        <div class="feature-card">
+          <div class="card-icon">🎮</div>
+          <h4>Game Development</h4>
+          <p>Pygame lets you build 2D games with Python. It's a great way to practise programming while building something fun.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="section">
+      <h2>✨ Key Features of Python</h2>
+      <div class="powers-grid">
+        <div class="power-item"><strong>🧹 Clean Syntax</strong><span>Reads like English. Indentation is mandatory, making all Python code look consistent.</span></div>
+        <div class="power-item"><strong>🆓 Free &amp; Open Source</strong><span>Python is completely free to download, use, and distribute — even commercially.</span></div>
+        <div class="power-item"><strong>📦 Huge Library Ecosystem</strong><span>PyPI has over 400,000 packages. Whatever you want to build, there's probably already a library for it.</span></div>
+        <div class="power-item"><strong>🌍 Cross-Platform</strong><span>Write once, run anywhere — Windows, macOS, Linux. Same Python code works on all of them.</span></div>
+        <div class="power-item"><strong>🔗 Great Community</strong><span>Millions of developers, endless tutorials, Stack Overflow answers, and active forums.</span></div>
+        <div class="power-item"><strong>🧩 Multi-Paradigm</strong><span>Supports functional, procedural, and object-oriented programming styles.</span></div>
+      </div>
+    </div>
+
+    <div class="section">
+      <h2>🐍 Python vs Other Languages — A Quick Taste</h2>
+      <p>Let's print "Hello, World!" in three different languages to see how clean Python really is:</p>
+      <div class="compare-grid">
+        <div class="compare-card">
+          <h4>Java</h4>
+          <div class="code-block"><code>public class Main {
+  public static void main(String[] args) {
+    System.out.println("Hello, World!");
+  }
+}</code></div>
+          <p class="compare-note">5 lines just to print one thing 😅</p>
+        </div>
+        <div class="compare-card">
+          <h4>🐍 Python</h4>
+          <div class="code-block"><code>print("Hello, World!")</code></div>
+          <p class="compare-note compare-note-success">1 line. That's it. ✅</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="callout callout-success">
+      <span class="callout-icon">🚀</span>
+      <div class="callout-text"><strong>You're all set!</strong> Now that you know what Python is, where it came from, how it runs, and where it's used — let's get it installed and write some actual code. Head to Chapter 01!</div>
+    </div>
+
+  </div>
+</section>
+
+<!-- ══ CH 01 ══ -->
+<section id="ch01">
+  <div class="chapter-header" data-num="01"><div class="chapter-num">Chapter 01</div><h1>Installation</h1></div>
+  <div class="content">
+    <div class="section">
+      <h2>Downloading Python</h2>
+      <ul>
+        <li>Open any browser → go to <strong>python.org</strong> → download Python for your operating system.</li>
+        <li>Run the installer. This gives you the <strong>Python Virtual Machine</strong> which converts your code into byte code that your computer can run.</li>
+      </ul>
+      <div class="callout callout-warn"><span class="callout-icon">⚠️</span><div class="callout-text"><strong>Important</strong>Check "Add Python to PATH" during installation on Windows — otherwise your terminal won't find Python!</div></div>
+    </div>
+    <div class="section">
+      <h2>Downloading an IDE</h2>
+      <p>An <strong>IDE (Integrated Development Environment)</strong> is where you write and run your code. Popular choices are VS Code, PyCharm, and Jupyter — but we'll use <strong>VS Code</strong> throughout this book.</p>
+    </div>
+    <div class="section">
+      <h2>Setting Up VS Code</h2>
+      <ul>
+        <li>Open VS Code → go to the <strong>Extensions</strong> panel (Ctrl+Shift+X)</li>
+        <li>Search for and install: <strong>Python</strong> (by Microsoft) and <strong>Code Runner</strong></li>
+        <li>Create a new file ending in <code>.py</code> and you're ready to go!</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ══ CH 02 ══ -->
+<section id="ch02">
+  <div class="chapter-header" data-num="02"><div class="chapter-num">Chapter 02</div><h1>Comments &amp; Variables</h1></div>
+  <div class="content">
+    <div class="section">
+      <h2>Comments</h2>
+      <p>Comments are notes you write in your code for yourself (or other developers). Python completely ignores them — they don't affect how the program runs.</p>
+      <div class="code-block"><code><span class="code-cmt"># This is a single-line comment</span>
+
+<span class="code-cmt">"""
+This is a multiline comment
+written using a docstring
+"""</span></code></div>
+      <div class="callout callout-info"><span class="callout-icon">💡</span><div class="callout-text">Python doesn't have a true multiline comment syntax. We "borrow" the triple-quote string <code>"""..."""</code> for this purpose.</div></div>
+    </div>
+    <div class="section">
+      <h2>Variables</h2>
+      <p>Think of a variable as a <strong>labelled box</strong> — you put a value inside and refer to it by the label whenever you need it.</p>
+      <div class="code-block"><code>name = <span class="code-str">"Akarsh"</span>
+age  = <span class="code-num">20</span>
+city = <span class="code-str">"Indore"</span></code></div>
+      <div class="callout callout-warn"><span class="callout-icon">🚫</span><div class="callout-text"><strong>Rules — these will cause errors:</strong>
+        <br>❌ &nbsp;<code>1name = "x"</code> &nbsp;→ can't start with a number
+        <br>❌ &nbsp;<code>my name = "x"</code> &nbsp;→ no spaces allowed
+        <br>❌ &nbsp;<code>my-name = "x"</code> &nbsp;→ no special characters (except underscore)</div></div>
+      <h3>Naming Conventions</h3>
+      <div class="code-block"><code>camelCase  → myVariableName
+PascalCase → MyVariableName
+snake_case → my_variable_name  <span class="code-cmt"># ✅ Python prefers this</span></code></div>
+    </div>
+  </div>
+</section>
+
+<!-- ══ CH 03 ══ -->
+<section id="ch03">
+  <div class="chapter-header" data-num="03"><div class="chapter-num">Chapter 03</div><h1>Data Types</h1></div>
+  <div class="content">
+    <div class="section">
+      <h2>What are Data Types?</h2>
+      <p>Every value in Python has a <strong>type</strong> that tells Python what kind of data it is and what you can do with it. You don't need to declare types — Python figures it out automatically.</p>
+    </div>
+    <div class="section">
+      <h2>The Main Data Types</h2>
+      <div class="powers-grid">
+        <div class="power-item"><strong>int</strong><span>Whole numbers: <code>1, 42, -7</code></span></div>
+        <div class="power-item"><strong>float</strong><span>Decimal numbers: <code>3.14, -0.5</code></span></div>
+        <div class="power-item"><strong>complex</strong><span>Real + imaginary: <code>3+4j</code></span></div>
+        <div class="power-item"><strong>str</strong><span>Text in quotes: <code>"hello"</code></span></div>
+        <div class="power-item"><strong>bool</strong><span>Only two values: <code>True</code> or <code>False</code></span></div>
+        <div class="power-item"><strong>NoneType</strong><span>Represents nothing: <code>None</code></span></div>
+      </div>
+    </div>
+    <div class="section">
+      <h2>Checking the Type</h2>
+      <div class="code-block"><code><span class="code-fn">print</span>(<span class="code-fn">type</span>(<span class="code-num">42</span>))       <span class="code-cmt"># &lt;class 'int'&gt;</span>
+<span class="code-fn">print</span>(<span class="code-fn">type</span>(<span class="code-num">3.14</span>))     <span class="code-cmt"># &lt;class 'float'&gt;</span>
+<span class="code-fn">print</span>(<span class="code-fn">type</span>(<span class="code-str">"hello"</span>))  <span class="code-cmt"># &lt;class 'str'&gt;</span>
+<span class="code-fn">print</span>(<span class="code-fn">type</span>(<span class="code-kw">True</span>))     <span class="code-cmt"># &lt;class 'bool'&gt;</span></code></div>
+    </div>
+  </div>
+</section>
+
+<!-- ══ CH 04 ══ -->
+<section id="ch04">
+  <div class="chapter-header" data-num="04"><div class="chapter-num">Chapter 04</div><h1>Strings &amp; Type Conversion</h1></div>
+  <div class="content">
+    <div class="section">
+      <h2>How Strings Work Internally</h2>
+      <p>Each character in a string is stored with its own <strong>Unicode number</strong>. That's why strings use more memory than integers.</p>
+      <div class="code-block"><code><span class="code-fn">ord</span>(<span class="code-str">"A"</span>)   <span class="code-cmt"># → 65  (Unicode of A)</span>
+<span class="code-fn">chr</span>(<span class="code-num">65</span>)   <span class="code-cmt"># → "A" (Character from Unicode)</span></code></div>
+    </div>
+    <div class="section">
+      <h2>String Indexing</h2>
+      <p>Every character in a string has a position number called an <strong>index</strong>. Positive indexes count from the left (starting at 0), negative from the right (starting at -1).</p>
+      <div class="code-block"><code>a = <span class="code-str">"Hello"</span>
+<span class="code-cmt">#   H  e  l  l  o</span>
+<span class="code-cmt">#   0  1  2  3  4   ← positive</span>
+<span class="code-cmt">#  -5 -4 -3 -2 -1   ← negative</span>
+
+<span class="code-fn">print</span>(a[<span class="code-num">0</span>])   <span class="code-cmt"># H</span>
+<span class="code-fn">print</span>(a[<span class="code-num">-1</span>])  <span class="code-cmt"># o</span></code></div>
+    </div>
+    <div class="section">
+      <h2>String Slicing</h2>
+      <p>Slicing cuts out a piece of a string. Syntax: <code>string[start : stop : step]</code> — note that <code>stop</code> index is <strong>excluded</strong>.</p>
+      <div class="code-block"><code>a = <span class="code-str">"hello"</span>
+<span class="code-fn">print</span>(a[<span class="code-num">1</span>:<span class="code-num">4</span>])    <span class="code-cmt"># ell  (index 1,2,3 — 4 excluded)</span>
+<span class="code-fn">print</span>(a[::<span class="code-num">-1</span>])   <span class="code-cmt"># olleh  (reversed!)</span></code></div>
+    </div>
+    <div class="section">
+      <h2>Type Conversion</h2>
+      <p>You can convert a value from one type to another using these built-in functions:</p>
+      <div class="powers-grid">
+        <div class="power-item"><strong>int()</strong><span>→ whole number</span></div>
+        <div class="power-item"><strong>float()</strong><span>→ decimal number</span></div>
+        <div class="power-item"><strong>str()</strong><span>→ text</span></div>
+        <div class="power-item"><strong>bool()</strong><span>→ True or False</span></div>
+      </div>
+      <div class="compare-grid">
+        <div class="compare-card">
+          <h4>⚡ Implicit (Automatic)</h4>
+          <p>Python converts automatically when needed.</p>
+          <div class="code-block"><code>a = <span class="code-num">12</span>
+<span class="code-fn">print</span>(a / <span class="code-num">2</span>)  <span class="code-cmt"># 6.0</span>
+<span class="code-cmt"># int ÷ int → float!</span></code></div>
+        </div>
+        <div class="compare-card">
+          <h4>🔧 Explicit (Manual)</h4>
+          <p>You tell Python to convert.</p>
+          <div class="code-block"><code>a = <span class="code-num">12</span>
+a = <span class="code-fn">str</span>(a)
+<span class="code-fn">print</span>(a)  <span class="code-cmt"># "12"</span></code></div>
+        </div>
+      </div>
+      <h3>The 7 Falsy Values</h3>
+      <p>Everything converts to <code>True</code> with <code>bool()</code> — <em>except</em> these 7 values which become <code>False</code>:</p>
+      <div class="falsy-grid">
+        <div class="falsy-item">0</div>
+        <div class="falsy-item">0.0</div>
+        <div class="falsy-item">False</div>
+        <div class="falsy-item">""</div>
+        <div class="falsy-item">[]</div>
+        <div class="falsy-item">{}</div>
+        <div class="falsy-item">()</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══ CH 05 ══ -->
+<section id="ch05">
+  <div class="chapter-header" data-num="05"><div class="chapter-num">Chapter 05</div><h1>Input, Output &amp; Operators</h1></div>
+  <div class="content">
+    <div class="section">
+      <h2>Output — print()</h2>
+      <div class="code-block"><code>name = <span class="code-str">"Akarsh"</span>
+age  = <span class="code-num">20</span>
+
+<span class="code-fn">print</span>(<span class="code-str">"Hello!"</span>)                         <span class="code-cmt"># basic</span>
+<span class="code-fn">print</span>(<span class="code-str">f"My name is <span class="code-str">{name}</span>"</span>)              <span class="code-cmt"># f-string</span>
+<span class="code-fn">print</span>(<span class="code-str">"Name:"</span>, name, <span class="code-str">"Age:"</span>, age)      <span class="code-cmt"># multiple values</span></code></div>
+    </div>
+    <div class="section">
+      <h2>Input — input()</h2>
+      <div class="callout callout-warn"><span class="callout-icon">⚠️</span><div class="callout-text"><strong>Remember:</strong> <code>input()</code> always returns a <strong>string</strong>. If you need a number, convert it manually with <code>int()</code> or <code>float()</code>.</div></div>
+      <div class="code-block"><code>name = <span class="code-fn">input</span>(<span class="code-str">"What is your name? "</span>)
+age  = <span class="code-fn">int</span>(<span class="code-fn">input</span>(<span class="code-str">"How old are you? "</span>))
+
+<span class="code-fn">print</span>(<span class="code-str">f"Hello {name}, you are {age} years old!"</span>)</code></div>
+    </div>
+    <div class="section">
+      <h2>Arithmetic Operators</h2>
+      <table class="styled-table">
+        <tr><th>Operator</th><th>Name</th><th>Example</th><th>Result</th></tr>
+        <tr><td>+</td><td>Addition</td><td>10 + 3</td><td>13</td></tr>
+        <tr><td>-</td><td>Subtraction</td><td>10 - 3</td><td>7</td></tr>
+        <tr><td>*</td><td>Multiplication</td><td>10 * 3</td><td>30</td></tr>
+        <tr><td>/</td><td>Division</td><td>10 / 3</td><td>3.333…</td></tr>
+        <tr><td>//</td><td>Floor Division</td><td>10 // 3</td><td>3</td></tr>
+        <tr><td>%</td><td>Modulus (remainder)</td><td>10 % 3</td><td>1</td></tr>
+        <tr><td>**</td><td>Exponentiation</td><td>2 ** 8</td><td>256</td></tr>
+      </table>
+    </div>
+    <div class="section">
+      <h2>Comparison Operators</h2>
+      <p>Always return <code>True</code> or <code>False</code>.</p>
+      <table class="styled-table">
+        <tr><th>Operator</th><th>Meaning</th><th>Example</th><th>Result</th></tr>
+        <tr><td>==</td><td>Equal to</td><td>5 == 5</td><td>True</td></tr>
+        <tr><td>!=</td><td>Not equal to</td><td>5 != 3</td><td>True</td></tr>
+        <tr><td>&gt;</td><td>Greater than</td><td>5 &gt; 3</td><td>True</td></tr>
+        <tr><td>&lt;</td><td>Less than</td><td>5 &lt; 3</td><td>False</td></tr>
+        <tr><td>&gt;=</td><td>Greater or equal</td><td>5 &gt;= 5</td><td>True</td></tr>
+        <tr><td>&lt;=</td><td>Less or equal</td><td>3 &lt;= 5</td><td>True</td></tr>
+      </table>
+    </div>
+    <div class="section">
+      <h2>Logical Operators</h2>
+      <table class="styled-table">
+        <tr><th>Operator</th><th>Returns True when…</th><th>Example</th></tr>
+        <tr><td>and</td><td>Both conditions are True</td><td>age &gt; 18 and has_id == True</td></tr>
+        <tr><td>or</td><td>At least one condition is True</td><td>is_admin or is_staff</td></tr>
+        <tr><td>not</td><td>Reverses the boolean</td><td>not is_banned</td></tr>
+      </table>
+    </div>
+    <div class="section">
+      <h2>Assignment Operators</h2>
+      <table class="styled-table">
+        <tr><th>Operator</th><th>Meaning</th><th>Equivalent to</th></tr>
+        <tr><td>+=</td><td>Add and assign</td><td>x = x + n</td></tr>
+        <tr><td>-=</td><td>Subtract and assign</td><td>x = x - n</td></tr>
+        <tr><td>*=</td><td>Multiply and assign</td><td>x = x * n</td></tr>
+        <tr><td>/=</td><td>Divide and assign</td><td>x = x / n</td></tr>
+        <tr><td>//=</td><td>Floor divide and assign</td><td>x = x // n</td></tr>
+        <tr><td>%=</td><td>Modulus and assign</td><td>x = x % n</td></tr>
+        <tr><td>**=</td><td>Power and assign</td><td>x = x ** n</td></tr>
+      </table>
+    </div>
+  </div>
+</section>
+
+<!-- ══ CH 06 ══ -->
+<section id="ch06">
+  <div class="chapter-header" data-num="06"><div class="chapter-num">Chapter 06</div><h1>Conditional Statements</h1></div>
+  <div class="content">
+    <div class="section">
+      <h2>Making Decisions in Code</h2>
+      <p>Real programs don't run the same code every time — they <strong>make decisions</strong>. Conditional statements let your program choose what to do based on a condition. That's why they're also called <em>control flow statements</em>.</p>
+      <div class="code-block"><code><span class="code-kw">if</span> condition:
+    <span class="code-cmt"># runs when condition is True</span>
+<span class="code-kw">elif</span> another_condition:
+    <span class="code-cmt"># runs if the above was False, this is True</span>
+<span class="code-kw">else</span>:
+    <span class="code-cmt"># runs when nothing above was True</span></code></div>
+    </div>
+    <div class="section">
+      <h2>Types at a Glance</h2>
+      <table class="styled-table">
+        <tr><th>Statement</th><th>When to use it</th></tr>
+        <tr><td>if</td><td>You have one condition to check</td></tr>
+        <tr><td>if-else</td><td>Two paths — True or False</td></tr>
+        <tr><td>if-elif-else</td><td>Multiple conditions checked one by one</td></tr>
+      </table>
+    </div>
+    <div class="questions">
+      <h3>📝 Practice Questions</h3>
+      <div class="q-item"><div class="q-num">Q1</div><div class="q-text">Accept two numbers and print the greatest between them.</div><div class="q-io"><span class="q-in">Input: 14, 7</span><span class="q-out">Output: 14 is greater</span></div></div>
+      <div class="q-item"><div class="q-num">Q2</div><div class="q-text">Accept gender from user and print a greeting message.</div><div class="q-io"><span class="q-in">Input: M</span><span class="q-out">Output: Good Morning Sir</span></div></div>
+      <div class="q-item"><div class="q-num">Q3</div><div class="q-text">Accept an integer and check if it is even or odd.</div><div class="q-io"><span class="q-in">Input: 9</span><span class="q-out">Output: 9 is Odd</span></div></div>
+      <div class="q-item"><div class="q-num">Q4</div><div class="q-text">Accept name and age — check if the user is a valid voter (18+).</div><div class="q-io"><span class="q-in">Input: Shery, 20</span><span class="q-out">Output: Hello Shery, you are a valid voter ✅</span></div></div>
+      <div class="q-item"><div class="q-num">Q5</div><div class="q-text">Accept a year and check if it is a leap year.</div><div class="q-io"><span class="q-in">Input: 2024</span><span class="q-out">Output: 2024 is a leap year ✅</span></div></div>
+      <div class="q-item"><div class="q-num">Q6 — Temperature Ladder</div><div class="q-text">Accept temperature in °C and print a description.</div>
+        <div class="q-io"><span class="q-in">Input: -5</span><span class="q-out">Freezing Cold 🥶</span></div>
+        <div class="q-io"><span class="q-in">Input: 25</span><span class="q-out">Pleasant 😊</span></div>
+        <div class="q-io"><span class="q-in">Input: 45</span><span class="q-out">Very Hot 🔥</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══ CH 07 ══ -->
+<section id="ch07">
+  <div class="chapter-header" data-num="07"><div class="chapter-num">Chapter 07</div><h1>Loops</h1></div>
+  <div class="content">
+    <div class="section">
+      <h2>Why Loops?</h2>
+      <p>Imagine printing "Hello" 100 times. Without loops: 100 lines of code. With a loop: just 2 lines. Loops let you <strong>repeat a block of code</strong> without rewriting it.</p>
+      <p>Python has 2 types of loops: <strong>for</strong> and <strong>while</strong>.</p>
+    </div>
+    <div class="section">
+      <h2>The Bucket Analogy 🪣</h2>
+      <!-- Base64 image removed as per instructions -->
+      <p class="illus-caption">Think of a bucket being filled one scoop at a time — that's how a loop works, repeating the same action until the job is done.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ══ CH 08 ══ -->
+<section id="ch08">
+  <div class="chapter-header" data-num="08"><div class="chapter-num">Chapter 08</div><h1>For Loop</h1></div>
+  <div class="content">
+    <div class="section">
+      <h2>The range() Function</h2>
+      <p><code>range()</code> generates a sequence of numbers. Think of it as saying "count from here to there".</p>
+      <div class="code-block"><code>range(stop)             <span class="code-cmt"># 0 up to stop-1</span>
+range(start, stop)      <span class="code-cmt"># start up to stop-1</span>
+range(start, stop, step)<span class="code-cmt"># start, jumping by step</span>
+
+<span class="code-fn">list</span>(range(<span class="code-num">5</span>))         <span class="code-cmt"># [0, 1, 2, 3, 4]</span>
+<span class="code-fn">list</span>(range(<span class="code-num">1</span>,<span class="code-num">6</span>))       <span class="code-cmt"># [1, 2, 3, 4, 5]</span>
+<span class="code-fn">list</span>(range(<span class="code-num">0</span>,<span class="code-num">10</span>,<span class="code-num">2</span>))   <span class="code-cmt"># [0, 2, 4, 6, 8]</span></code></div>
+    </div>
+    <div class="section">
+      <h2>For Loop with Numbers</h2>
+      <div class="code-block"><code><span class="code-kw">for</span> i <span class="code-kw">in</span> <span class="code-fn">range</span>(<span class="code-num">1</span>, <span class="code-num">6</span>):
+    <span class="code-fn">print</span>(i)
+
+<span class="code-cmt"># Output: 1  2  3  4  5</span></code></div>
+    </div>
+    <div class="section">
+      <h2>For Loop with Strings</h2>
+      <div class="code-block"><code>name = <span class="code-str">"hello"</span>
+
+<span class="code-cmt"># Method 1 — via index</span>
+<span class="code-kw">for</span> i <span class="code-kw">in</span> <span class="code-fn">range</span>(<span class="code-fn">len</span>(name)):
+    <span class="code-fn">print</span>(name[i])
+
+<span class="code-cmt"># Method 2 — direct (simpler!)</span>
+<span class="code-kw">for</span> char <span class="code-kw">in</span> name:
+    <span class="code-fn">print</span>(char)</code></div>
+    </div>
+    <div class="section">
+      <h2>break, continue &amp; else — The Traffic Light Analogy 🚦</h2>
+      <div class="analogy-card">
+        <h4>🚦 Imagine you're driving through 10 traffic signals on your way home</h4>
+        <p class="analogy-sub">Each signal = one loop iteration. Here's what each keyword does:</p>
+        <div class="analogy-steps">
+          <div class="analogy-step">
+            <div class="step-icon">🛑</div>
+            <div class="step-kw">break</div>
+            <div class="step-desc">You spot an accident ahead — you <strong>immediately stop</strong> and take a U-turn. Loop ends completely.</div>
+          </div>
+          <div class="analogy-step">
+            <div class="step-icon">⏭️</div>
+            <div class="step-kw">continue</div>
+            <div class="step-desc">One signal is broken — you <strong>skip it</strong> and keep driving to the next one. Loop skips this iteration.</div>
+          </div>
+          <div class="analogy-step">
+            <div class="step-icon">🏠</div>
+            <div class="step-kw">else</div>
+            <div class="step-desc">You crossed all signals with no problems — you reached home safely. Runs only when loop finishes <strong>without a break</strong>.</div>
+          </div>
+        </div>
+      </div>
+      <div class="code-block"><code><span class="code-kw">for</span> i <span class="code-kw">in</span> <span class="code-fn">range</span>(<span class="code-num">1</span>, <span class="code-num">11</span>):
+    <span class="code-kw">if</span> i == <span class="code-num">5</span>:
+        <span class="code-kw">break</span>        <span class="code-cmt"># stop at signal 5 (accident!)</span>
+    <span class="code-kw">if</span> i == <span class="code-num">3</span>:
+        <span class="code-kw">continue</span>     <span class="code-cmt"># skip signal 3 (broken light)</span>
+    <span class="code-fn">print</span>(<span class="code-str">f"Signal {i} — passed ✅"</span>)
+<span class="code-kw">else</span>:
+    <span class="code-fn">print</span>(<span class="code-str">"Reached home safely! 🏠"</span>)  <span class="code-cmt"># only if no break</span></code></div>
+    </div>
+    <div class="questions">
+      <h3>📝 For Loop Questions</h3>
+      <div class="q-item"><div class="q-num">Q1</div><div class="q-text">Print "Hello World" n times.</div><div class="q-io"><span class="q-in">Input: 3</span><span class="q-out">Hello World × 3 lines</span></div></div>
+      <div class="q-item"><div class="q-num">Q2</div><div class="q-text">Print natural numbers from 1 to n.</div><div class="q-io"><span class="q-in">Input: 5</span><span class="q-out">1 2 3 4 5</span></div></div>
+      <div class="q-item"><div class="q-num">Q3</div><div class="q-text">Reverse for loop — print n down to 1.</div><div class="q-io"><span class="q-in">Input: 5</span><span class="q-out">5 4 3 2 1</span></div></div>
+      <div class="q-item"><div class="q-num">Q4</div><div class="q-text">Print the multiplication table of a number.</div><div class="q-io"><span class="q-in">Input: 5</span><span class="q-out">5×1=5, 5×2=10 … 5×10=50</span></div></div>
+      <div class="q-item"><div class="q-num">Q5</div><div class="q-text">Sum of first n natural numbers.</div><div class="q-io"><span class="q-in">Input: 5</span><span class="q-out">Sum = 15</span></div></div>
+      <div class="q-item"><div class="q-num">Q6</div><div class="q-text">Factorial of a number.</div><div class="q-io"><span class="q-in">Input: 5</span><span class="q-out">5! = 120</span></div></div>
+      <div class="q-item"><div class="q-num">Q7</div><div class="q-text">Print sum of all even and odd numbers in a range separately.</div><div class="q-io"><span class="q-in">Input: 1 to 10</span><span class="q-out">Even sum = 30, Odd sum = 25</span></div></div>
+      <div class="q-item"><div class="q-num">Q8</div><div class="q-text">Print all factors of a number.</div><div class="q-io"><span class="q-in">Input: 12</span><span class="q-out">1 2 3 4 6 12</span></div></div>
+      <div class="q-item"><div class="q-num">Q9</div><div class="q-text">Check if a number is perfect (sum of factors = the number itself).</div><div class="q-io"><span class="q-in">Input: 6</span><span class="q-out">6 is a Perfect Number ✅ (1+2+3=6)</span></div></div>
+      <div class="q-item"><div class="q-num">Q10</div><div class="q-text">Check if a number is prime.</div><div class="q-io"><span class="q-in">Input: 17</span><span class="q-out">17 is Prime ✅</span><span class="q-in">Input: 9</span><span class="q-out">9 is NOT Prime ❌</span></div></div>
+      <div class="q-item"><div class="q-num">Q11</div><div class="q-text">Reverse a string without using built-in functions.</div><div class="q-io"><span class="q-in">Input: "Python"</span><span class="q-out">nohtyP</span></div></div>
+      <div class="q-item"><div class="q-num">Q12</div><div class="q-text">Check if a string is a palindrome.</div><div class="q-io"><span class="q-in">Input: "racecar"</span><span class="q-out">Palindrome ✅</span><span class="q-in">Input: "hello"</span><span class="q-out">Not a palindrome ❌</span></div></div>
+      <div class="q-item"><div class="q-num">Q13</div><div class="q-text">Count letters, digits, and special symbols in a string.</div><div class="q-io"><span class="q-in">Input: "P@#yn26at^&amp;i5ve"</span><span class="q-out">Chars=8, Digits=3, Symbols=4</span></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ══ CH 09 ══ -->
+<section id="ch09">
+  <div class="chapter-header" data-num="09"><div class="chapter-num">Chapter 09</div><h1>While Loop</h1></div>
+  <div class="content">
+    <div class="section">
+      <h2>While Loop</h2>
+      <p>The while loop keeps running <strong>as long as a condition is True</strong>. You use it when you don't know how many times you'll need to repeat.</p>
+      <div class="code-block"><code>count = <span class="code-num">1</span>
+<span class="code-kw">while</span> count &lt;= <span class="code-num">5</span>:
+    <span class="code-fn">print</span>(count)
+    count += <span class="code-num">1</span>
+
+<span class="code-cmt"># Output: 1  2  3  4  5</span></code></div>
+      <div class="callout callout-warn"><span class="callout-icon">⚠️</span><div class="callout-text"><strong>Infinite Loop Danger!</strong> Always make sure your condition will eventually become False — otherwise your program runs forever!</div></div>
+      <div class="callout callout-info"><span class="callout-icon">💡</span><div class="callout-text">While loops also support <strong>break</strong>, <strong>continue</strong>, and <strong>else</strong> exactly like for loops.</div></div>
+    </div>
+    <div class="questions">
+      <h3>📝 While Loop Questions</h3>
+      <div class="q-item"><div class="q-num">Q1</div><div class="q-text">Separate each digit of a number and print on a new line.</div><div class="q-io"><span class="q-in">Input: 1234</span><span class="q-out">4 → 3 → 2 → 1</span></div></div>
+      <div class="q-item"><div class="q-num">Q2</div><div class="q-text">Accept a number and print its reverse.</div><div class="q-io"><span class="q-in">Input: 12345</span><span class="q-out">54321</span></div></div>
+      <div class="q-item"><div class="q-num">Q3</div><div class="q-text">Check if a number is palindromic (equal to its reverse).</div><div class="q-io"><span class="q-in">Input: 121</span><span class="q-out">Palindrome ✅</span><span class="q-in">Input: 123</span><span class="q-out">Not Palindrome ❌</span></div></div>
+      <div class="q-item"><div class="q-num">Q4</div><div class="q-text">Build a number guessing game — computer picks a random number, user keeps guessing until correct.</div><div class="q-io"><span class="q-out">Guess: 50 → Too low! Guess: 75 → Too high! Guess: 63 → 🎉 Correct!</span></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ══ CH 10 ══ -->
+<section id="ch10">
+  <div class="chapter-header" data-num="10"><div class="chapter-num">Chapter 10</div><h1>Functions</h1></div>
+  <div class="content">
+    <div class="section">
+      <h2>What are Functions?</h2>
+      <p>A function is a <strong>reusable block of code</strong> with a name. Instead of writing the same logic 10 times, you write it once as a function and call it 10 times.</p>
+      <div class="code-block"><code><span class="code-kw">def</span> <span class="code-fn">greet</span>():
+    <span class="code-fn">print</span>(<span class="code-str">"Hello, welcome to Python!"</span>)
+
+<span class="code-fn">greet</span>()   <span class="code-cmt"># ← this is calling the function</span></code></div>
+    </div>
+    <div class="section">
+      <h2>Parameters &amp; Arguments</h2>
+      <div class="compare-grid">
+        <div class="compare-card"><h4>📋 Parameter</h4><p>The variable name in the function definition. Like a placeholder.</p><div class="code-block"><code><span class="code-kw">def</span> <span class="code-fn">greet</span>(name):  <span class="code-cmt"># ← parameter</span>
+    ...</code></div></div>
+        <div class="compare-card"><h4>📦 Argument</h4><p>The actual value you pass when calling the function.</p><div class="code-block"><code><span class="code-fn">greet</span>(<span class="code-str">"Alice"</span>)  <span class="code-cmt"># ← argument</span></code></div></div>
+      </div>
+    </div>
+    <div class="section">
+      <h2>Types of Arguments</h2>
+      <div class="code-block"><code><span class="code-cmt"># 1. Positional — order matters</span>
+<span class="code-kw">def</span> <span class="code-fn">add</span>(a, b):
+    <span class="code-kw">return</span> a + b
+<span class="code-fn">add</span>(<span class="code-num">5</span>, <span class="code-num">3</span>)       <span class="code-cmt"># → 8</span>
+
+<span class="code-cmt"># 2. Default — works even without passing a value</span>
+<span class="code-kw">def</span> <span class="code-fn">greet</span>(name=<span class="code-str">"Guest"</span>):
+    <span class="code-fn">print</span>(<span class="code-str">f"Hello {name}"</span>)
+<span class="code-fn">greet</span>()            <span class="code-cmt"># Hello Guest</span>
+<span class="code-fn">greet</span>(<span class="code-str">"Akarsh"</span>)  <span class="code-cmt"># Hello Akarsh</span>
+
+<span class="code-cmt"># 3. Keyword — pass in any order</span>
+<span class="code-kw">def</span> <span class="code-fn">info</span>(name, age):
+    <span class="code-fn">print</span>(<span class="code-str">f"{name} is {age}"</span>)
+<span class="code-fn">info</span>(age=<span class="code-num">25</span>, name=<span class="code-str">"Akarsh"</span>)  <span class="code-cmt"># order doesn't matter</span></code></div>
+    </div>
+  </div>
+</section>
+
+<!-- ══ CH 11 ══ -->
+<section id="ch11">
+  <div class="chapter-header" data-num="11"><div class="chapter-num">Chapter 11</div><h1>Data Structures</h1></div>
+  <div class="content">
+    <div class="section">
+      <h2>The 4 Built-in Data Structures</h2>
+      <p>When you need to store <em>multiple values</em> in one variable, you use a data structure. Python gives you 4 ready to use:</p>
+      <table class="styled-table">
+        <tr><th>Structure</th><th>Ordered?</th><th>Mutable?</th><th>Duplicates?</th><th>Access by</th></tr>
+        <tr><td>List</td><td>✅ Yes</td><td>✅ Yes</td><td>✅ Yes</td><td>Index</td></tr>
+        <tr><td>Tuple</td><td>✅ Yes</td><td>❌ No</td><td>✅ Yes</td><td>Index</td></tr>
+        <tr><td>Set</td><td>❌ No</td><td>✅ Yes</td><td>❌ No</td><td>Methods</td></tr>
+        <tr><td>Dictionary</td><td>✅ Yes</td><td>✅ Yes</td><td>Keys: ❌</td><td>Key</td></tr>
+      </table>
+    </div>
+  </div>
+</section>
+
+<!-- ══ CH 12 ══ -->
+<section id="ch12">
+  <div class="chapter-header" data-num="12"><div class="chapter-num">Chapter 12</div><h1>List</h1></div>
+  <div class="content">
+    <div class="section">
+      <h2>Creating and Accessing Lists</h2>
+      <div class="code-block"><code>fruits = [<span class="code-str">"apple"</span>, <span class="code-str">"banana"</span>, <span class="code-str">"mango"</span>]
+
+<span class="code-fn">print</span>(fruits[<span class="code-num">0</span>])    <span class="code-cmt"># apple</span>
+<span class="code-fn">print</span>(fruits[<span class="code-num">-1</span>])   <span class="code-cmt"># mango</span>
+<span class="code-fn">print</span>(fruits[<span class="code-num">0</span>:<span class="code-num">2</span>])  <span class="code-cmt"># ['apple', 'banana']</span>
+
+fruits[<span class="code-num">1</span>] = <span class="code-str">"grape"</span>  <span class="code-cmt"># mutation — lists allow this!</span></code></div>
+    </div>
+    <div class="section">
+      <h2>Key List Methods</h2>
+      <div class="code-block"><code>lst = [<span class="code-num">3</span>, <span class="code-num">1</span>, <span class="code-num">4</span>, <span class="code-num">1</span>, <span class="code-num">5</span>]
+
+lst.append(<span class="code-num">9</span>)       <span class="code-cmt"># [3,1,4,1,5,9]   — add to end</span>
+lst.insert(<span class="code-num">0</span>, <span class="code-num">0</span>)    <span class="code-cmt"># [0,3,1,4,1,5,9] — insert at index</span>
+lst.remove(<span class="code-num">1</span>)       <span class="code-cmt"># removes first 1</span>
+lst.pop()            <span class="code-cmt"># removes last element</span>
+lst.sort()           <span class="code-cmt"># sort ascending</span>
+lst.reverse()        <span class="code-cmt"># reverse in place</span>
+<span class="code-fn">len</span>(lst)             <span class="code-cmt"># number of items</span></code></div>
+    </div>
+    <div class="questions">
+      <h3>📝 List Questions</h3>
+      <div class="q-item"><div class="q-num">Q1</div><div class="q-text">Print all positive and negative elements separately.</div><div class="q-io"><span class="q-in">Input: [3, -1, 4, -5, 9]</span><span class="q-out">Positive: [3,4,9] Negative: [-1,-5]</span></div></div>
+      <div class="q-item"><div class="q-num">Q2</div><div class="q-text">Find the mean (average) of all list elements.</div><div class="q-io"><span class="q-in">Input: [10, 20, 30, 40]</span><span class="q-out">Mean = 25.0</span></div></div>
+      <div class="q-item"><div class="q-num">Q3</div><div class="q-text">Find the greatest element and print its index.</div><div class="q-io"><span class="q-in">Input: [4, 8, 2, 9, 1]</span><span class="q-out">Greatest = 9 at index 3</span></div></div>
+      <div class="q-item"><div class="q-num">Q4</div><div class="q-text">Find the second greatest element.</div><div class="q-io"><span class="q-in">Input: [4, 8, 2, 9, 1]</span><span class="q-out">Second greatest = 8</span></div></div>
+      <div class="q-item"><div class="q-num">Q5</div><div class="q-text">Check if the list is already sorted.</div><div class="q-io"><span class="q-in">Input: [1, 3, 5, 7]</span><span class="q-out">List is sorted ✅</span><span class="q-in">Input: [3, 1, 4]</span><span class="q-out">Not sorted ❌</span></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ══ CH 13 ══ -->
+<section id="ch13">
+  <div class="chapter-header" data-num="13"><div class="chapter-num">Chapter 13</div><h1>Tuple</h1></div>
+  <div class="content">
+    <div class="section">
+      <h2>Tuple — The Immutable List</h2>
+      <p>A tuple is exactly like a list, except <strong>you cannot change it</strong> once created. Use tuples for data that should stay constant — like days of the week, coordinates, or config values.</p>
+      <div class="code-block"><code>days = (<span class="code-str">"Mon"</span>, <span class="code-str">"Tue"</span>, <span class="code-str">"Wed"</span>)
+
+<span class="code-fn">print</span>(days[<span class="code-num">0</span>])   <span class="code-cmt"># Mon</span>
+days[<span class="code-num">0</span>] = <span class="code-str">"X"</span>   <span class="code-cmt"># ❌ TypeError — tuples are immutable</span></code></div>
+    </div>
+    <div class="section">
+      <h2>Tuple Methods (Only 2!)</h2>
+      <div class="code-block"><code>t = (<span class="code-num">1</span>, <span class="code-num">2</span>, <span class="code-num">3</span>, <span class="code-num">2</span>, <span class="code-num">1</span>)
+t.index(<span class="code-num">2</span>)    <span class="code-cmt"># → 1  (first position of 2)</span>
+t.count(<span class="code-num">2</span>)    <span class="code-cmt"># → 2  (2 appears twice)</span></code></div>
+    </div>
+  </div>
+</section>
+
+<!-- ══ CH 14 ══ -->
+<section id="ch14">
+  <div class="chapter-header" data-num="14"><div class="chapter-num">Chapter 14</div><h1>Set</h1></div>
+  <div class="content">
+    <div class="section">
+      <h2>Set — Unique Values Only</h2>
+      <p>A set automatically removes duplicates and has no guaranteed order. Great for checking membership and performing math-style set operations.</p>
+      <div class="code-block"><code>s = {<span class="code-num">1</span>, <span class="code-num">2</span>, <span class="code-num">2</span>, <span class="code-num">3</span>, <span class="code-num">3</span>, <span class="code-num">3</span>}
+<span class="code-fn">print</span>(s)   <span class="code-cmt"># {1, 2, 3} — duplicates removed!</span></code></div>
+    </div>
+    <div class="section">
+      <h2>Set Operations</h2>
+      <div class="code-block"><code>a = {<span class="code-num">1</span>, <span class="code-num">2</span>, <span class="code-num">3</span>, <span class="code-num">4</span>}
+b = {<span class="code-num">3</span>, <span class="code-num">4</span>, <span class="code-num">5</span>, <span class="code-num">6</span>}
+
+a | b   <span class="code-cmt"># Union         → {1,2,3,4,5,6}</span>
+a &amp; b   <span class="code-cmt"># Intersection  → {3,4}</span>
+a - b   <span class="code-cmt"># Difference    → {1,2}</span>
+a ^ b   <span class="code-cmt"># Symmetric diff→ {1,2,5,6}</span></code></div>
+    </div>
+  </div>
+</section>
+
+<!-- ══ CH 15 ══ -->
+<section id="ch15">
+  <div class="chapter-header" data-num="15"><div class="chapter-num">Chapter 15</div><h1>Dictionary</h1></div>
+  <div class="content">
+    <div class="section">
+      <h2>Key-Value Storage</h2>
+      <p>A dictionary stores data as <strong>key: value pairs</strong> — like a real dictionary where you look up a word (key) to find its meaning (value).</p>
+      <div class="code-block"><code>person = {<span class="code-str">"name"</span>: <span class="code-str">"Akarsh"</span>, <span class="code-str">"age"</span>: <span class="code-num">20</span>, <span class="code-str">"city"</span>: <span class="code-str">"Indore"</span>}
+
+<span class="code-cmt"># Read</span>
+<span class="code-fn">print</span>(person[<span class="code-str">"name"</span>])        <span class="code-cmt"># Akarsh</span>
+
+<span class="code-cmt"># Update</span>
+person[<span class="code-str">"age"</span>] = <span class="code-num">21</span>
+
+<span class="code-cmt"># Add new key</span>
+person[<span class="code-str">"course"</span>] = <span class="code-str">"Python"</span>
+
+<span class="code-cmt"># Delete</span>
+<span class="code-kw">del</span> person[<span class="code-str">"city"</span>]
+
+<span class="code-cmt"># Traverse</span>
+<span class="code-kw">for</span> key, val <span class="code-kw">in</span> person.items():
+    <span class="code-fn">print</span>(key, <span class="code-str">"→"</span>, val)</code></div>
+    </div>
+    <div class="questions">
+      <h3>📝 Dictionary Questions</h3>
+      <div class="q-item"><div class="q-num">Q1</div><div class="q-text">Merge two dictionaries into one.</div><div class="q-io"><span class="q-in">d1={a:1}, d2={b:2}</span><span class="q-out">{a:1, b:2}</span></div></div>
+      <div class="q-item"><div class="q-num">Q2</div><div class="q-text">Sum all values in a dictionary.</div><div class="q-io"><span class="q-in">{"a":10,"b":20,"c":30}</span><span class="q-out">Sum = 60</span></div></div>
+      <div class="q-item"><div class="q-num">Q3</div><div class="q-text">Count the frequency of each element in a list using a dictionary.</div><div class="q-io"><span class="q-in">["a","b","a","c","b","a"]</span><span class="q-out">{"a":3,"b":2,"c":1}</span></div></div>
+      <div class="q-item"><div class="q-num">Q4</div><div class="q-text">Combine two dicts, adding values for common keys.</div><div class="q-io"><span class="q-in">d1={a:5,b:3}, d2={b:4,c:2}</span><span class="q-out">{a:5, b:7, c:2}</span></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ══ CH 16 ══ -->
+<section id="ch16">
+  <div class="chapter-header" data-num="16"><div class="chapter-num">Chapter 16</div><h1>Exception Handling</h1></div>
+  <div class="content">
+    <div class="section">
+      <h2>Errors vs Exceptions</h2>
+      <div class="compare-grid">
+        <div class="compare-card"><h4>❌ Errors (unfixable)</h4><ul><li>SyntaxError — wrong syntax</li><li>IndentationError — bad spacing</li><li>TabError — mixing tabs/spaces</li></ul></div>
+        <div class="compare-card"><h4>✅ Exceptions (handleable!)</h4><ul><li>ZeroDivisionError</li><li>TypeError</li><li>ValueError</li><li>FileNotFoundError</li></ul></div>
+      </div>
+    </div>
+    <div class="section">
+      <h2>Handling Exceptions</h2>
+      <div class="code-block"><code><span class="code-kw">try</span>:
+    result = <span class="code-num">10</span> / <span class="code-num">0</span>
+<span class="code-kw">except</span> ZeroDivisionError:
+    <span class="code-fn">print</span>(<span class="code-str">"Can't divide by zero!"</span>)
+<span class="code-kw">else</span>:
+    <span class="code-fn">print</span>(<span class="code-str">"Success:"</span>, result)
+<span class="code-kw">finally</span>:
+    <span class="code-fn">print</span>(<span class="code-str">"This always runs."</span>)</code></div>
+      <table class="styled-table">
+        <tr><th>Keyword</th><th>Purpose</th></tr>
+        <tr><td>try</td><td>Wrap the risky code</td></tr>
+        <tr><td>except</td><td>Handle the exception</td></tr>
+        <tr><td>else</td><td>Runs only if no exception occurred</td></tr>
+        <tr><td>finally</td><td>Always runs — good for cleanup</td></tr>
+        <tr><td>raise</td><td>Manually throw your own exception</td></tr>
+      </table>
+    </div>
+  </div>
+</section>
+
+<!-- ══ CH 17 ══ -->
+<section id="ch17">
+  <div class="chapter-header" data-num="17"><div class="chapter-num">Chapter 17</div><h1>File Handling</h1></div>
+  <div class="content">
+    <div class="section">
+      <h2>File Modes</h2>
+      <table class="styled-table">
+        <tr><th>Mode</th><th>Meaning</th><th>Creates file?</th></tr>
+        <tr><td>'r'</td><td>Read only</td><td>❌ (must exist)</td></tr>
+        <tr><td>'w'</td><td>Write (overwrites!)</td><td>✅</td></tr>
+        <tr><td>'a'</td><td>Append to end</td><td>✅</td></tr>
+        <tr><td>'x'</td><td>Create (fails if exists)</td><td>✅</td></tr>
+      </table>
+    </div>
+    <div class="section">
+      <h2>Reading &amp; Writing</h2>
+      <div class="code-block"><code><span class="code-cmt"># Writing</span>
+<span class="code-kw">with</span> <span class="code-fn">open</span>(<span class="code-str">"notes.txt"</span>, <span class="code-str">"w"</span>) <span class="code-kw">as</span> f:
+    f.write(<span class="code-str">"Hello from Python!"</span>)
+
+<span class="code-cmt"># Reading</span>
+<span class="code-kw">with</span> <span class="code-fn">open</span>(<span class="code-str">"notes.txt"</span>, <span class="code-str">"r"</span>) <span class="code-kw">as</span> f:
+    content = f.read()
+    <span class="code-fn">print</span>(content)
+
+<span class="code-cmt"># Appending</span>
+<span class="code-kw">with</span> <span class="code-fn">open</span>(<span class="code-str">"notes.txt"</span>, <span class="code-str">"a"</span>) <span class="code-kw">as</span> f:
+    f.write(<span class="code-str">"\nAdded a new line!"</span>)</code></div>
+      <div class="callout callout-success"><span class="callout-icon">✅</span><div class="callout-text">Always use the <strong>with</strong> statement — it automatically closes the file for you, even if an error occurs.</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ══ CH 18 ══ -->
+<section id="ch18">
+  <div class="chapter-header" data-num="18"><div class="chapter-num">Chapter 18</div><h1>OOP in Python</h1></div>
+  <div class="content">
+    <div class="section">
+      <h2>Three Ways to Write the Same Program</h2>
+      <div class="code-block"><code><span class="code-cmt"># Imperative — simple but not reusable</span>
+a, b = <span class="code-num">5</span>, <span class="code-num">3</span>
+<span class="code-fn">print</span>(a + b)
+
+<span class="code-cmt"># Functional — reusable</span>
+<span class="code-kw">def</span> <span class="code-fn">add</span>(a, b): <span class="code-kw">return</span> a + b
+
+<span class="code-cmt"># Object Oriented — scalable &amp; organised</span>
+<span class="code-kw">class</span> Calculator:
+    <span class="code-kw">def</span> <span class="code-fn">add</span>(self, a, b): <span class="code-kw">return</span> a + b
+
+calc = Calculator()
+<span class="code-fn">print</span>(calc.add(<span class="code-num">5</span>, <span class="code-num">3</span>))</code></div>
+      <div class="callout callout-info"><span class="callout-icon">🎯</span><div class="callout-text">OOP key concepts: <strong>Classes · Objects · Encapsulation · Inheritance · Polymorphism · Abstraction</strong></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ══ CH 19 ══ -->
+<section id="ch19">
+  <div class="chapter-header" data-num="19"><div class="chapter-num">Chapter 19</div><h1>Classes</h1></div>
+  <div class="content">
+    <div class="section">
+      <h2>Class = Blueprint</h2>
+      <p>A class is a <strong>blueprint</strong> — like an architect's plan for a house. The plan itself isn't a house, but you can build many houses from it. Each house is an <strong>object</strong>.</p>
+      <div class="code-block"><code><span class="code-kw">class</span> Dog:
+    species = <span class="code-str">"Canis lupus"</span>      <span class="code-cmt"># ← Attribute</span>
+
+    <span class="code-kw">def</span> <span class="code-fn">bark</span>(self):              <span class="code-cmt"># ← Method</span>
+        <span class="code-fn">print</span>(<span class="code-str">"Woof!"</span>)
+
+my_dog = Dog()                    <span class="code-cmt"># create object</span>
+<span class="code-fn">print</span>(my_dog.species)             <span class="code-cmt"># Canis lupus</span>
+my_dog.bark()                     <span class="code-cmt"># Woof!</span></code></div>
+    </div>
+  </div>
+</section>
+
+<!-- ══ CH 20 ══ -->
+<section id="ch20">
+  <div class="chapter-header" data-num="20"><div class="chapter-num">Chapter 20</div><h1>Objects</h1></div>
+  <div class="content">
+    <div class="section">
+      <h2>Objects = Instances of a Class</h2>
+      <div class="callout callout-info"><span class="callout-icon">🏭</span><div class="callout-text">Think of a <strong>Bag Factory</strong>. The factory has a blueprint (class) that needs material, zips, and pockets. Reebok and Campus both use this blueprint but provide their own specifications — they become two different <strong>objects</strong>.</div></div>
+      <div class="code-block"><code><span class="code-kw">class</span> Bag:
+    <span class="code-kw">def</span> <span class="code-fn">__init__</span>(self, material, zips):
+        self.material = material
+        self.zips = zips
+
+reebok = Bag(<span class="code-str">"leather"</span>, <span class="code-num">3</span>)   <span class="code-cmt"># object 1</span>
+campus = Bag(<span class="code-str">"nylon"</span>, <span class="code-num">2</span>)     <span class="code-cmt"># object 2</span>
+
+<span class="code-fn">print</span>(reebok.material)  <span class="code-cmt"># leather</span>
+<span class="code-fn">print</span>(campus.material)  <span class="code-cmt"># nylon</span></code></div>
+    </div>
+  </div>
+</section>
+
+<!-- ══ CH 21 ══ -->
+<section id="ch21">
+  <div class="chapter-header" data-num="21"><div class="chapter-num">Chapter 21</div><h1>Constructor</h1></div>
+  <div class="content">
+    <div class="section">
+      <h2>__init__ — The Constructor</h2>
+      <p>The constructor is a special method that <strong>runs automatically</strong> the moment you create an object. You use it to set up the object's initial data.</p>
+      <p><code>self</code> is the object itself — it's how the method knows which object's data to set.</p>
+      <div class="code-block"><code><span class="code-kw">class</span> Student:
+    <span class="code-kw">def</span> <span class="code-fn">__init__</span>(self, name, grade):
+        self.name  = name    <span class="code-cmt"># stored on THIS object</span>
+        self.grade = grade
+
+s1 = Student(<span class="code-str">"Akarsh"</span>, <span class="code-str">"A"</span>)
+s2 = Student(<span class="code-str">"Shery"</span>, <span class="code-str">"B"</span>)
+
+<span class="code-fn">print</span>(s1.name)   <span class="code-cmt"># Akarsh</span>
+<span class="code-fn">print</span>(s2.name)   <span class="code-cmt"># Shery</span></code></div>
+    </div>
+  </div>
+</section>
+
+<!-- ══ CH 22 ══ -->
+<section id="ch22">
+  <div class="chapter-header" data-num="22"><div class="chapter-num">Chapter 22</div><h1>Attributes &amp; Methods</h1></div>
+  <div class="content">
+    <div class="section">
+      <h2>Attributes</h2>
+      <div class="compare-grid">
+        <div class="compare-card"><h4>Class Attribute</h4><p>Shared by <em>all</em> objects of the class.</p><div class="code-block"><code><span class="code-kw">class</span> Dog:
+    species = <span class="code-str">"Canis"</span>  <span class="code-cmt"># class</span></code></div></div>
+        <div class="compare-card"><h4>Instance Attribute</h4><p>Unique to <em>each</em> object.</p><div class="code-block"><code><span class="code-kw">def</span> <span class="code-fn">__init__</span>(self, name):
+    self.name = name  <span class="code-cmt"># instance</span></code></div></div>
+      </div>
+    </div>
+    <div class="section">
+      <h2>Methods</h2>
+      <div class="code-block"><code><span class="code-kw">class</span> Example:
+    count = <span class="code-num">0</span>
+
+    <span class="code-kw">def</span> <span class="code-fn">instance_method</span>(self):       <span class="code-cmt"># needs self</span>
+        <span class="code-kw">return</span> <span class="code-str">"Works with object"</span>
+
+    <span class="code-fn">@classmethod</span>
+    <span class="code-kw">def</span> <span class="code-fn">class_method</span>(cls):           <span class="code-cmt"># needs cls</span>
+        <span class="code-kw">return</span> cls.count
+
+    <span class="code-fn">@staticmethod</span>
+    <span class="code-kw">def</span> <span class="code-fn">static_method</span>():            <span class="code-cmt"># needs neither</span>
+        <span class="code-kw">return</span> <span class="code-str">"Just a helper function"</span></code></div>
+    </div>
+  </div>
+</section>
+
+<!-- ══ CH 23 ══ -->
+<section id="ch23">
+  <div class="chapter-header" data-num="23"><div class="chapter-num">Chapter 23</div><h1>Inheritance</h1></div>
+  <div class="content">
+    <div class="section">
+      <h2>Child Inherits from Parent</h2>
+      <p>Just like children inherit traits from parents, a child class automatically gets all attributes and methods of the parent class.</p>
+      <div class="code-block"><code><span class="code-kw">class</span> Animal:
+    <span class="code-kw">def</span> <span class="code-fn">breathe</span>(self):
+        <span class="code-fn">print</span>(<span class="code-str">"Breathing..."</span>)
+
+<span class="code-kw">class</span> Dog(Animal):     <span class="code-cmt"># Dog inherits from Animal</span>
+    <span class="code-kw">def</span> <span class="code-fn">bark</span>(self):
+        <span class="code-fn">print</span>(<span class="code-str">"Woof!"</span>)
+
+d = Dog()
+d.breathe()   <span class="code-cmt"># inherited from Animal ✅</span>
+d.bark()      <span class="code-cmt"># Dog's own method ✅</span></code></div>
+    </div>
+    <div class="section">
+      <h2>Types of Inheritance</h2>
+      <div class="code-block"><code><span class="code-cmt"># Single — one parent</span>
+<span class="code-kw">class</span> Child(Parent): ...
+
+<span class="code-cmt"># Multiple — two parents</span>
+<span class="code-kw">class</span> Child(Parent1, Parent2): ...
+<span class="code-cmt"># MRO: Parent1's methods take priority</span>
+
+<span class="code-cmt"># Multilevel — grandparent → parent → child</span>
+<span class="code-kw">class</span> Child(Parent):
+    <span class="code-kw">def</span> <span class="code-fn">__init__</span>(self, name, grade):
+        <span class="code-fn">super</span>().__init__(name)  <span class="code-cmt"># call Parent's __init__</span>
+        self.grade = grade</code></div>
+    </div>
+  </div>
+</section>
+
+<!-- ══ CH 24 ══ -->
+<section id="ch24">
+  <div class="chapter-header" data-num="24"><div class="chapter-num">Chapter 24</div><h1>Polymorphism</h1></div>
+  <div class="content">
+    <div class="section">
+      <h2>Same Name, Different Behaviour</h2>
+      <p><strong>Polymorphism</strong> = "many forms". The same method name behaves differently depending on which object calls it.</p>
+      <div class="code-block"><code><span class="code-kw">class</span> Dog:
+    <span class="code-kw">def</span> <span class="code-fn">speak</span>(self): <span class="code-fn">print</span>(<span class="code-str">"Woof! 🐕"</span>)
+
+<span class="code-kw">class</span> Cat:
+    <span class="code-kw">def</span> <span class="code-fn">speak</span>(self): <span class="code-fn">print</span>(<span class="code-str">"Meow! 🐈"</span>)
+
+<span class="code-kw">class</span> Duck:
+    <span class="code-kw">def</span> <span class="code-fn">speak</span>(self): <span class="code-fn">print</span>(<span class="code-str">"Quack! 🦆"</span>)
+
+<span class="code-cmt"># Same function call — different results!</span>
+<span class="code-kw">for</span> animal <span class="code-kw">in</span> [Dog(), Cat(), Duck()]:
+    animal.speak()</code></div>
+      <div class="callout callout-info"><span class="callout-icon">🦆</span><div class="callout-text"><strong>Duck Typing:</strong> "If it walks like a duck and quacks like a duck — it's a duck." Python doesn't care about the <em>type</em> of object, only whether it has the method you're calling.</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ══ CH 25 ══ -->
+<section id="ch25">
+  <div class="chapter-header" data-num="25"><div class="chapter-num">Chapter 25</div><h1>Encapsulation</h1></div>
+  <div class="content">
+    <div class="section">
+      <h2>Hiding Internal Details</h2>
+      <p>Encapsulation means keeping data <strong>safe inside a class</strong> and only exposing what's necessary. Think of it like a medicine capsule — the drug is inside, protected.</p>
+      <div class="code-block"><code><span class="code-kw">class</span> BankAccount:
+    <span class="code-kw">def</span> <span class="code-fn">__init__</span>(self):
+        self.owner    = <span class="code-str">"Akarsh"</span>      <span class="code-cmt"># public</span>
+        self._balance = <span class="code-num">1000</span>         <span class="code-cmt"># protected (convention)</span>
+        self.__pin    = <span class="code-num">1234</span>         <span class="code-cmt"># private (enforced)</span>
+
+    <span class="code-kw">def</span> <span class="code-fn">get_balance</span>(self):           <span class="code-cmt"># safe accessor</span>
+        <span class="code-kw">return</span> self._balance
+
+acc = BankAccount()
+<span class="code-fn">print</span>(acc.owner)       <span class="code-cmt"># ✅ Akarsh</span>
+<span class="code-fn">print</span>(acc._balance)    <span class="code-cmt"># ⚠️ works but bad practice</span>
+<span class="code-fn">print</span>(acc.__pin)       <span class="code-cmt"># ❌ AttributeError</span></code></div>
+    </div>
+  </div>
+</section>
+
+<!-- ══ CH 26 ══ -->
+<section id="ch26">
+  <div class="chapter-header" data-num="26"><div class="chapter-num">Chapter 26</div><h1>Abstraction</h1></div>
+  <div class="content">
+    <div class="section">
+      <h2>Hide Complexity, Show Simplicity</h2>
+      <p>Abstraction means showing only what the user needs to see, and hiding how it actually works. Like a TV remote — you press a button, you don't need to know the electronics inside.</p>
+      <div class="code-block"><code><span class="code-kw">from</span> abc <span class="code-kw">import</span> ABC, abstractmethod
+
+<span class="code-kw">class</span> Shape(ABC):
+    <span class="code-fn">@abstractmethod</span>
+    <span class="code-kw">def</span> <span class="code-fn">area</span>(self):     <span class="code-cmt"># defined, not implemented</span>
+        <span class="code-kw">pass</span>
+
+<span class="code-kw">class</span> Circle(Shape):
+    <span class="code-kw">def</span> <span class="code-fn">__init__</span>(self, r): self.r = r
+    <span class="code-kw">def</span> <span class="code-fn">area</span>(self): <span class="code-kw">return</span> <span class="code-num">3.14</span> * self.r ** <span class="code-num">2</span>
+
+c = Circle(<span class="code-num">5</span>)
+<span class="code-fn">print</span>(c.area())   <span class="code-cmt"># 78.5</span></code></div>
+    </div>
+  </div>
+</section>
+
+<!-- ══ CH 27 ══ -->
+<section id="ch27">
+  <div class="chapter-header" data-num="27"><div class="chapter-num">Chapter 27</div><h1>Dunder Methods</h1></div>
+  <div class="content">
+    <div class="section">
+      <h2>Magic Methods</h2>
+      <p>Dunder (double underscore) methods let your objects behave like built-in Python types. They're called automatically when you use operators or built-in functions.</p>
+      <div class="code-block"><code><span class="code-kw">class</span> Vector:
+    <span class="code-kw">def</span> <span class="code-fn">__init__</span>(self, x, y):
+        self.x, self.y = x, y
+
+    <span class="code-kw">def</span> <span class="code-fn">__str__</span>(self):          <span class="code-cmt"># called by print()</span>
+        <span class="code-kw">return</span> <span class="code-str">f"({self.x}, {self.y})"</span>
+
+    <span class="code-kw">def</span> <span class="code-fn">__add__</span>(self, other):   <span class="code-cmt"># called by +</span>
+        <span class="code-kw">return</span> Vector(self.x + other.x, self.y + other.y)
+
+    <span class="code-kw">def</span> <span class="code-fn">__len__</span>(self):          <span class="code-cmt"># called by len()</span>
+        <span class="code-kw">return</span> <span class="code-num">2</span>
+
+v1 = Vector(<span class="code-num">1</span>, <span class="code-num">2</span>)
+v2 = Vector(<span class="code-num">3</span>, <span class="code-num">4</span>)
+<span class="code-fn">print</span>(v1)       <span class="code-cmt"># (1, 2)</span>
+<span class="code-fn">print</span>(v1 + v2)  <span class="code-cmt"># (4, 6)</span>
+<span class="code-fn">print</span>(<span class="code-fn">len</span>(v1))  <span class="code-cmt"># 2</span></code></div>
+    </div>
+  </div>
+</section>
+
+<!-- ══ CH 28 ══ -->
+<section id="ch28">
+  <div class="chapter-header" data-num="28"><div class="chapter-num">Chapter 28</div><h1>Advanced Topics</h1></div>
+  <div class="content">
+    <div class="section">
+      <h2>Decorators</h2>
+      <p>A decorator wraps a function to add extra behaviour without modifying its code. Think of it as gift wrapping — the gift (function) is still the same, but it now has a wrapper around it.</p>
+      <div class="code-block"><code><span class="code-kw">def</span> <span class="code-fn">timer</span>(func):
+    <span class="code-kw">def</span> <span class="code-fn">wrapper</span>():
+        <span class="code-fn">print</span>(<span class="code-str">"⏱ Starting..."</span>)
+        func()
+        <span class="code-fn">print</span>(<span class="code-str">"✅ Done!"</span>)
+    <span class="code-kw">return</span> wrapper
+
+<span class="code-fn">@timer</span>
+<span class="code-kw">def</span> <span class="code-fn">greet</span>():
+    <span class="code-fn">print</span>(<span class="code-str">"Hello!"</span>)
+
+<span class="code-fn">greet</span>()
+<span class="code-cmt"># ⏱ Starting...</span>
+<span class="code-cmt"># Hello!</span>
+<span class="code-cmt"># ✅ Done!</span></code></div>
+    </div>
+    <div class="section">
+      <h2>*args and **kwargs</h2>
+      <p>When you don't know how many arguments a function will receive, use <code>*args</code> (for positional) and <code>**kwargs</code> (for keyword).</p>
+      <div class="code-block"><code><span class="code-kw">def</span> <span class="code-fn">total</span>(*args):          <span class="code-cmt"># args is a tuple</span>
+    <span class="code-kw">return</span> <span class="code-fn">sum</span>(args)
+
+<span class="code-fn">print</span>(<span class="code-fn">total</span>(<span class="code-num">1</span>, <span class="code-num">2</span>, <span class="code-num">3</span>, <span class="code-num">4</span>))    <span class="code-cmt"># 10</span>
+<span class="code-fn">print</span>(<span class="code-fn">total</span>(<span class="code-num">10</span>, <span class="code-num">20</span>))         <span class="code-cmt"># 30</span>
+
+<span class="code-kw">def</span> <span class="code-fn">profile</span>(**kwargs):       <span class="code-cmt"># kwargs is a dict</span>
+    <span class="code-kw">for</span> k, v <span class="code-kw">in</span> kwargs.items():
+        <span class="code-fn">print</span>(<span class="code-str">f"{k}: {v}"</span>)
+
+<span class="code-fn">profile</span>(name=<span class="code-str">"Akarsh"</span>, age=<span class="code-num">20</span>)</code></div>
+    </div>
+    <div class="section">
+      <h2>Comprehensions — One-liners</h2>
+      <div class="code-block"><code><span class="code-cmt"># List comprehension</span>
+squares = [x**<span class="code-num">2</span> <span class="code-kw">for</span> x <span class="code-kw">in</span> <span class="code-fn">range</span>(<span class="code-num">5</span>)]         <span class="code-cmt"># [0,1,4,9,16]</span>
+evens   = [x <span class="code-kw">for</span> x <span class="code-kw">in</span> <span class="code-fn">range</span>(<span class="code-num">10</span>) <span class="code-kw">if</span> x%<span class="code-num">2</span>==<span class="code-num">0</span>]  <span class="code-cmt"># [0,2,4,6,8]</span>
+
+<span class="code-cmt"># Dict comprehension</span>
+squared = {x: x**<span class="code-num">2</span> <span class="code-kw">for</span> x <span class="code-kw">in</span> <span class="code-fn">range</span>(<span class="code-num">5</span>)}   <span class="code-cmt"># {0:0,1:1,2:4...}</span>
+
+<span class="code-cmt"># Set comprehension</span>
+unique = {x%<span class="code-num">3</span> <span class="code-kw">for</span> x <span class="code-kw">in</span> <span class="code-fn">range</span>(<span class="code-num">10</span>)}       <span class="code-cmt"># {0,1,2}</span></code></div>
+    </div>
+    <div class="section">
+      <h2>Lambda Functions</h2>
+      <div class="code-block"><code><span class="code-cmt"># Lambda = anonymous one-line function</span>
+square = <span class="code-kw">lambda</span> x: x ** <span class="code-num">2</span>
+add    = <span class="code-kw">lambda</span> a, b: a + b
+check  = <span class="code-kw">lambda</span> x: <span class="code-str">"even"</span> <span class="code-kw">if</span> x%<span class="code-num">2</span>==<span class="code-num">0</span> <span class="code-kw">else</span> <span class="code-str">"odd"</span>
+
+<span class="code-fn">print</span>(square(<span class="code-num">5</span>))          <span class="code-cmt"># 25</span>
+<span class="code-fn">print</span>(add(<span class="code-num">3</span>, <span class="code-num">7</span>))         <span class="code-cmt"># 10</span>
+<span class="code-fn">print</span>(check(<span class="code-num">4</span>))           <span class="code-cmt"># even</span></code></div>
+    </div>
+    <div class="section">
+      <h2>map(), filter(), zip()</h2>
+      <div class="code-block"><code>nums = [<span class="code-num">1</span>, <span class="code-num">2</span>, <span class="code-num">3</span>, <span class="code-num">4</span>, <span class="code-num">5</span>]
+
+<span class="code-cmt"># map — transform every item</span>
+doubled = <span class="code-fn">list</span>(<span class="code-fn">map</span>(<span class="code-kw">lambda</span> x: x*<span class="code-num">2</span>, nums))  <span class="code-cmt"># [2,4,6,8,10]</span>
+
+<span class="code-cmt"># filter — keep items that pass the test</span>
+evens = <span class="code-fn">list</span>(<span class="code-fn">filter</span>(<span class="code-kw">lambda</span> x: x%<span class="code-num">2</span>==<span class="code-num">0</span>, nums)) <span class="code-cmt"># [2,4]</span>
+
+<span class="code-cmt"># zip — combine two lists into pairs</span>
+names  = [<span class="code-str">"A"</span>, <span class="code-str">"B"</span>, <span class="code-str">"C"</span>]
+scores = [<span class="code-num">90</span>, <span class="code-num">85</span>, <span class="code-num">78</span>]
+pairs  = <span class="code-fn">list</span>(<span class="code-fn">zip</span>(names, scores))  <span class="code-cmt"># [('A',90),('B',85),...]</span></code></div>
+    </div>
+    <div class="section">
+      <h2>Modules &amp; Packages</h2>
+      <div class="code-block"><code><span class="code-cmt"># Built-in modules</span>
+<span class="code-kw">import</span> math
+<span class="code-kw">import</span> random
+<span class="code-kw">from</span> datetime <span class="code-kw">import</span> datetime
+
+<span class="code-fn">print</span>(math.sqrt(<span class="code-num">16</span>))           <span class="code-cmt"># 4.0</span>
+<span class="code-fn">print</span>(random.randint(<span class="code-num">1</span>, <span class="code-num">100</span>))  <span class="code-cmt"># random number</span>
+<span class="code-fn">print</span>(datetime.now())           <span class="code-cmt"># current date/time</span>
+
+<span class="code-cmt"># Third-party (install with pip)</span>
+<span class="code-cmt"># pip install numpy pandas matplotlib</span></code></div>
+    </div>
+    <div class="questions">
+      <h3>🚀 Advanced Challenge Questions</h3>
+      <div class="q-item"><div class="q-num">Pattern 1</div><div class="q-text">Print a right-angle triangle with stars.</div><div class="q-io"><span class="q-in">Input: 4</span><span class="q-out">* / ** / *** / ****</span></div></div>
+      <div class="q-item"><div class="q-num">Pattern 2</div><div class="q-text">Print a mirrored right-angle triangle.</div><div class="q-io"><span class="q-in">Input: 4</span><span class="q-out">**** / *** / ** / *</span></div></div>
+      <div class="q-item"><div class="q-num">Pattern 3</div><div class="q-text">Print a centred diamond with stars.</div><div class="q-io"><span class="q-in">Input: 5</span><span class="q-out">Diamond shape</span></div></div>
+      <div class="q-item"><div class="q-num">Q1 — Strong Number</div><div class="q-text">A number is strong if sum of factorials of its digits equals the number.</div><div class="q-io"><span class="q-in">Input: 145</span><span class="q-out">Strong ✅ (1!+4!+5! = 145)</span></div></div>
+      <div class="q-item"><div class="q-num">Q2 — Prime Range</div><div class="q-text">Print all prime numbers between two numbers.</div><div class="q-io"><span class="q-in">Input: 10, 30</span><span class="q-out">11 13 17 19 23 29</span></div></div>
+      <div class="q-item"><div class="q-num">Q3 — Most Frequent</div><div class="q-text">Find which element occurred most in a list.</div><div class="q-io"><span class="q-in">Input: [1,3,3,2,1,3,4]</span><span class="q-out">3 (appeared 3 times)</span></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ══ CLOSING ══ -->
+<section id="closing">
+  <div class="closing">
+    <p class="closing-label">A message from the creator</p>
+    <p class="closing-message">
+      "We'll be learning all of this and so much more on this channel. I, <strong>Akarsh Vyas</strong>, as a creator and representative of Sheryians AI, would like to sincerely thank each and every one of you who stayed with us till the end. You are truly precious to us. Much love! 💙"
+    </p>
+    <p class="closing-brand">Sheryians Coding School</p>
+  </div>
+</section>
+
+</div><!-- .main -->
+
+<!-- JavaScript for sidebar toggle and active link highlighting -->
+<script>
+  // Mobile menu toggle
+  const menuBtn = document.getElementById('menuBtn');
+  const sidebar = document.getElementById('sidebar');
+  menuBtn.addEventListener('click', () => {
+    sidebar.classList.toggle('open');
+    menuBtn.textContent = sidebar.classList.contains('open') ? '✕' : '☰';
+  });
+
+  // Close sidebar when clicking a link on mobile
+  document.querySelectorAll('.sidebar a').forEach(a => {
+    a.addEventListener('click', () => {
+      if (window.innerWidth <= 768) {
+        sidebar.classList.remove('open');
+        menuBtn.textContent = '☰';
+      }
+    });
+  });
+
+  // Active section highlighting
+  const sections = document.querySelectorAll('section[id]');
+  const links = document.querySelectorAll('.sidebar a');
+  const io = new IntersectionObserver(entries => {
+    entries.forEach(e => {
+      if (e.isIntersecting) {
+        links.forEach(a => a.classList.remove('active'));
+        const a = document.querySelector(`.sidebar a[href="#${e.target.id}"]`);
+        if (a) a.classList.add('active');
+      }
+    });
+  }, { threshold: 0.25 });
+  sections.forEach(s => io.observe(s));
+</script>
+</body>
+</html>
